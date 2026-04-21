@@ -1,0 +1,145 @@
+.contact-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.form-shell {
+  background-color: #1a1b1e;
+  border: 1px solid #2c2e33;
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 32px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e9ecef;
+}
+
+.form-field input,
+.form-field textarea {
+  background-color: #25262b;
+  border: 1px solid #373a40;
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 16px;
+  transition: all 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: none;
+  border-color: #339af0;
+  box-shadow: 0 0 0 4px rgba(51, 154, 240, 0.2);
+  background-color: #2c2e33;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #909296;
+}
+
+.form-field small {
+  font-size: 12px;
+  color: #909296;
+  margin-top: 4px;
+}
+
+.submit-button {
+  background-color: #339af0;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+}
+
+.submit-button:hover {
+  background-color: #228be6;
+  transform: translateY(-1px);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+.form-message {
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form-message.error {
+  background-color: rgba(250, 82, 82, 0.1);
+  color: #ff8787;
+  border: 1px solid rgba(250, 82, 82, 0.2);
+}
+
+.form-message.success {
+  background-color: rgba(64, 192, 87, 0.1);
+  color: #8ce99a;
+  border: 1px solid rgba(64, 192, 87, 0.2);
+}
+
+/* Success Card */
+.success-card {
+  text-align: center;
+}
+
+.success-card__text {
+  font-size: 18px;
+  color: #ced4da;
+  margin-bottom: 24px;
+}
+
+.secondary-button {
+  background-color: transparent;
+  color: #339af0;
+  border: 1px solid #339af0;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.secondary-button:hover {
+  background-color: rgba(51, 154, 240, 0.1);
+}
